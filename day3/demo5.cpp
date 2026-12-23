@@ -1,0 +1,20 @@
+#include<iostream>
+using namespace std;
+
+void func(int (*arr) [3], int rows)
+ {
+    for(int i=0;i<3;i++)
+    {
+        for(int j=0;j<3;j++)
+        cout<<" "<<*((*(arr+i))+j);
+        cout<<endl;
+    }
+}
+
+int main()
+{
+    int arr[3][3]={21,23,34,45,56,66,67,78,89};
+    func(arr,3);
+   
+    return 0;
+}
